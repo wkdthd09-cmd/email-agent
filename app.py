@@ -1,6 +1,12 @@
 import streamlit as st
 import google.generativeai as genai
 
+# 웹페이지 탭 이름과 아이콘 설정 (반드시 가장 먼저 작성!)
+st.set_page_config(
+    page_title="메일 작성 에이전트",
+    page_icon="💌"  # ✉️, 📧, 📨 등 원하는 편지 이모지로 바꿔도 돼!
+)
+
 # Streamlit Cloud의 비밀 설정(Secrets)에서 API 키를 안전하게 불러옴
 API_KEY = st.secrets["GEMINI_API_KEY"]
 genai.configure(api_key=API_KEY)
