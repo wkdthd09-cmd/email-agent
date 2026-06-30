@@ -12,7 +12,7 @@ API_KEY = st.secrets["GEMINI_API_KEY"]
 genai.configure(api_key=API_KEY)
 model = genai.GenerativeModel('gemini-2.5-flash')
 
-st.title("맞춤형 메일 작성 에이전트")
+st.title("맞춤형 메일 작성 에이전트💌")
 
 st.subheader("1. 기본 정보")
 col1, col2 = st.columns(2)
